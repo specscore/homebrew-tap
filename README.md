@@ -1,6 +1,6 @@
 # SpecScore Homebrew Tap
 
-Homebrew tap for [SpecScore](https://specscore.md) CLIs.
+Homebrew tap for [SpecScore](https://specscore.org) CLIs.
 
 ## Install
 
